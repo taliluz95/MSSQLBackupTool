@@ -6,8 +6,6 @@
 ## Remarks
 By default passwords won't be saved by "Save Config" button, that's intended.
 Make sure that if you alter the application to your needs you need to store your password properly and not in plain text !
-Todo:
-Add MEGA API integration
 ---
 ## Overview
 
@@ -59,8 +57,9 @@ MSSQLBackupTool/
 ```
 
 Backup and compression operations run asynchronously off the UI thread, with progress relayed back to the log panel via `IProgress<string>`, keeping the interface responsive during long-running operations.
-
 ---
 
+## Todo
+Integrate MEGA API to allow uploads.
 
 
