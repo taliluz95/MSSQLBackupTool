@@ -56,9 +56,6 @@ MSSQLBackupTool/
     AppSettings.cs                     — persisted user preferences
 ```
 
-Backup and compression operations run asynchronously off the UI thread, with progress relayed back to the log panel via `IProgress<string>`, keeping the interface responsive during long-running operations.
----
-
 ## Todo
 Integrate MEGA API to allow uploads.
 
