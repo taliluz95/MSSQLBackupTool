@@ -3,7 +3,12 @@
 **A Windows desktop utility for automated, scheduled backups of Microsoft SQL Server databases — built in C# / .NET 8 (WinForms).**
 
 ---
-
+## Remarks
+By default passwords won't be saved by "Save Config" button, that's intended.
+Make sure that if you alter the application to your needs you need to store your password properly and not in plain text !
+Todo:
+Add MEGA API integration
+---
 ## Overview
 
 MSSQLBackupTool is a standalone WinForms application that connects to any SQL Server instance, lists its user databases, and lets the user select which ones to back up — either on demand or on a recurring schedule. Each backup run is compressed into a single archive and optionally cleaned up automatically, with all user preferences persisted between sessions.
@@ -56,8 +61,6 @@ MSSQLBackupTool/
 Backup and compression operations run asynchronously off the UI thread, with progress relayed back to the log panel via `IProgress<string>`, keeping the interface responsive during long-running operations.
 
 ---
-
-## Remarks
 
 
 
